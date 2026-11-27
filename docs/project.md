@@ -196,6 +196,8 @@ A primeira dobra precisa mostrar em poucos segundos **nome, escritor, motivo de 
 
 ## 5. Copy editorial proposta — `/livros/ainda-tenho-estradas/`
 
+A seção 19 documenta a revisão comercial de 27/11/2026 e substitui os CTAs e textos de aquisição históricos desta página.
+
 ### Cabeçalho da obra
 
 - Breadcrumb: `Início / Livros / Ainda Tenho Estradas`
@@ -452,3 +454,9 @@ A solicitação “Implementação definitiva” substitui as decisões de apres
 As referências não autorizam copiar a criança fictícia, a capa alterada da segunda obra, frases não documentadas, promessas comerciais ou fotos de instituições não fornecidas. Usar retrato atual do acervo no álbum de origens, capas integrais originais e citação autêntica. Formulários, player vertical e textos completos exigem alturas maiores do que os mockups; legibilidade prevalece sobre redução artificial do conteúdo.
 
 Assets planejados: composição artística do retrato original no litoral; estrada panorâmica com primeiro plano rochoso; papel/caderno/bússola; ilustração de formação; cenário conceitual hidrelétrico. Fontes e prompts serão registrados em `art-direction-assets.md`. Fotos de banda, cavalo e moto continuam documentais, sem alteração de identidade. Nenhuma screenshot de referência será usada como interface ou fundo integral.
+
+## 19. Compra de Ainda Tenho Estradas — 27/11/2026
+
+O usuário informou que a obra está disponível na Amazon e no Mercado Livre e forneceu as URLs dos anúncios. Na rota individual, a abertura e a seção de aquisição exibem “Comprar na Amazon” e “Comprar no Mercado Livre”. As URLs ficam em `aindaTenhoEstradas.purchaseLinks`, em `src/data/books.ts`. Os links abrem em nova aba com `rel="noopener noreferrer"`. A página mantém o contato por WhatsApp para conversar com o autor e delega preços, estoque e condições às lojas.
+
+Os arquivos locais ficam em `public/images/marketplaces/`. A Amazon usa o selo brasileiro empilhado na versão escura do kit “Disponível na Amazon”. O Mercado Livre usa o símbolo oficial servido pelo CDN da plataforma. [Kit da Amazon Ads](https://advertising.amazon.com/en-ca/resources/ad-policy/brand-usage#available-at-amazon-logo) · [Arquivo do Mercado Livre](https://http2.mlstatic.com/frontend-assets/ml-web-navigation/ui-navigation/5.21.22/mercadolibre/180x180.png)

@@ -33,7 +33,9 @@ Motion nativo em `src/lib/useEditorialMotion.ts`: Web Animations API, Intersecti
 
 ## Contatos
 
-WhatsApp público confirmado: **+55 81 99952-2510**. Usado em wa.me como `5581999522510`, com texto codificado e contexto geral ou por obra. Nome, e-mail opcional e mensagem do formulário viram uma conversa preparada; o visitante conclui o envio no WhatsApp. Nenhuma compra, preço ou estoque é presumido.
+WhatsApp público confirmado: **+55 81 99952-2510**. Usado em wa.me como `5581999522510`, com texto codificado e contexto geral ou por obra. Nome, e-mail opcional e mensagem do formulário viram uma conversa preparada; o visitante conclui o envio no WhatsApp.
+
+Na página de Ainda Tenho Estradas, a compra é feita na Amazon ou no Mercado Livre pelos links em `src/data/books.ts`. Os valores e as condições são apresentados pelas lojas. O WhatsApp continua disponível para conversar com Roberto. Os arquivos de marca locais e suas fontes estão documentados na seção 19 de `docs/project.md`.
 
 E-mail: **rbrt.farias@gmail.com**. Para habilitar envio pela função:
 
@@ -56,7 +58,7 @@ URL definitiva confirmada em 19/10/2026: https://robertofariasoficial.com.br. O 
 
 Arquivos recebidos em `public/` preservados, incluindo as capas originais completas. O acervo contém WebPs e dois MP4s; o ZIP original citado pela auditoria não está no checkout. Derivados responsivos têm nomes próprios. Os Heroes usam uma composição artística autorizada a partir do retrato original, identificada como tal. Cenários gerados não são registros documentais da trajetória. A banda aparece no capítulo da música; cavalo e moto têm destaque na narrativa visual de novas experiências, sem inventar local ou data.
 
-Pendências externas: credenciais/remetente/DNS do e-mail; aprovação editorial e direitos das mídias; subtítulo conflitante 40/60; disponibilidade, preço, pagamento, frete e URLs comerciais; dados bibliográficos e sinopses oficiais; transcrição/legendas dos vídeos. A pendência de autorização de WhatsApp foi resolvida nesta rodada.
+Pendências externas: credenciais/remetente/DNS do e-mail; aprovação editorial e direitos das mídias; subtítulo conflitante 40/60; situação comercial de Viva Seus 60+; dados bibliográficos e sinopses oficiais; transcrição/legendas dos vídeos. A pendência de autorização de WhatsApp foi resolvida nesta rodada.
 
 Testes de API usam provedor simulado e não enviam e-mails. QA real de navegação, formulário e visual está documentado em `docs/qa-approved-direction.md`. A primeira publicação foi verificada no navegador em desktop/mobile; ver `docs/qa-cloudflare.md`. Não houve entrega real de e-mail, teste em aparelho físico ou certificação WCAG.
 

@@ -7,7 +7,7 @@ export const contactMessages: Record<ContactContext, string> = {
   general:
     "Olá, Roberto! Conheci seu site e gostaria de conversar sobre seus livros.",
   estradas:
-    "Olá, Roberto! Conheci seu site e gostaria de informações sobre Ainda Tenho Estradas, disponibilidade, valor e entrega.",
+    "Olá, Roberto! Conheci seu site e gostaria de conversar com você sobre Ainda Tenho Estradas.",
   viva: "Olá, Roberto! Conheci seu site e gostaria de informações sobre Viva Seus 60+ com Saúde e Propósito, disponibilidade, valor e entrega.",
 };
 export const whatsappLink = (message = contactMessages.general) =>

@@ -197,3 +197,7 @@ O usuário confirmou nesta conversa de implementação o número +55 81 99952-25
 O usuário confirmou o WhatsApp público **+55 81 99952-2510** nesta conversa; a implementação usa exclusivamente `5581999522510`. A pendência histórica de autorização desse canal foi resolvida.
 
 O pedido posterior “Redesign Premium, Storytelling Visual e Motion Design” autorizou imagens artísticas/simbólicas e `/sobre/`. As três artes documentadas em `art-direction-assets.md` são ilustrações conceituais geradas, identificadas na interface, sem valor documental e sem representar lugares visitados, objetos pessoais ou manuscritos de Roberto. Fotografias e capas recebidas permanecem autênticas e separadas dessas artes. As datas da biografia pública não foram ampliadas além das declarações auditadas.
+
+## Atualização comercial — 27/11/2026
+
+O usuário confirmou a disponibilidade de Ainda Tenho Estradas na Amazon e no Mercado Livre e forneceu os dois endereços comerciais publicados na página individual. Esta atualização resolve a pendência de URLs para essa obra. Preços, estoque e condições de entrega são consultados nas lojas. Permanecem as demais pendências bibliográficas e a situação comercial de Viva Seus 60+.

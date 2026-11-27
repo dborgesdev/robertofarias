@@ -1,6 +1,6 @@
 import BookCover from "../ui/BookCover";
-import { acquisitionLink, contactEmail } from "../../data/contact";
-import { ActionLink, Eyebrow } from "../ui/Editorial";
+import BookPurchaseLinks from "../ui/BookPurchaseLinks";
+import { Eyebrow } from "../ui/Editorial";
 export default function BookAcquisition() {
   return (
     <section id="contato" className="section book-acquisition">
@@ -25,26 +25,11 @@ export default function BookAcquisition() {
           <BookCover />
         </div>
         <div className="acquisition-copy" data-reveal="rise">
-          <h3>Quer saber como adquirir o livro?</h3>
-          <p>
-            Escreva ao autor para consultar disponibilidade, condições e opções
-            de compra.
-          </p>
-          <ActionLink href={acquisitionLink("estradas")}>
-            Falar pelo WhatsApp
-          </ActionLink>
-          <a
-            className="button button-secondary"
-            href={`mailto:${contactEmail}?subject=Interesse%20em%20Ainda%20Tenho%20Estradas`}
-          >
-            Enviar por e-mail ↗
-          </a>
+          <h3>Escolha onde comprar seu exemplar</h3>
+          <BookPurchaseLinks />
           <a className="text-link" href="/contato/">
-            Outras formas de contato ↗
+            Fale com Roberto ↗
           </a>
-          <p className="small-note">
-            Valores e disponibilidade devem ser consultados diretamente.
-          </p>
         </div>
       </div>
     </section>

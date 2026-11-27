@@ -4,7 +4,7 @@
 
 O usuário confirmou expressamente nesta conversa o número **+55 81 99952-2510**, para uso como contato público de Roberto Farias. O valor internacional usado em wa.me é `5581999522510`. Essa autorização substitui a pendência de WhatsApp dos documentos históricos; não foi inferida do número antigo da exportação.
 
-WhatsApp passou a ser a conversão principal por solicitação do usuário. Mensagens distintas para contato geral, Ainda Tenho Estradas e Viva Seus 60+; valores, estoque, entrega e formas de pagamento continuam sendo consultas, sem anúncio de condições não confirmadas. O e-mail `rbrt.farias@gmail.com` permanece como alternativa.
+WhatsApp passou a ser a conversão principal por solicitação do usuário em outubro de 2026. Em 27/11/2026, os botões de aquisição da página de Ainda Tenho Estradas passaram a apontar para Amazon e Mercado Livre. O WhatsApp flutuante nessa rota abre uma conversa sobre a obra com Roberto. O contato geral, o formulário, o e-mail `rbrt.farias@gmail.com` e a consulta sobre Viva Seus 60+ seguem disponíveis.
 
 A rota `/contato/` e a reformulação do CTA final/formulário foram autorizadas nesta rodada. A copy biográfica e editorial das obras permanece baseada na especificação. O título de acolhimento solicitado foi adotado: “Toda boa história começa com uma conversa.”
 

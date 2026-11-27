@@ -1,7 +1,7 @@
 import ArtScene from "../ui/ArtScene";
 import BookCover from "../ui/BookCover";
-import { acquisitionLink } from "../../data/contact";
-import { ActionLink, Eyebrow } from "../ui/Editorial";
+import BookPurchaseLinks from "../ui/BookPurchaseLinks";
+import { Eyebrow } from "../ui/Editorial";
 export default function BookHero() {
   return (
     <section className="book-hero scene-dark min-h-[calc(100vh-80px)]">
@@ -35,9 +35,7 @@ export default function BookHero() {
               maturidade.
             </p>
             <div className="actions" data-hero="actions">
-              <ActionLink href={acquisitionLink("estradas")}>
-                Consultar como adquirir
-              </ActionLink>
+              <BookPurchaseLinks />
               <a className="button button-secondary" href="/sobre/">
                 Sobre o autor ↗
               </a>

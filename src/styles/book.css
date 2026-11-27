@@ -190,8 +190,8 @@
 }
 .book-acquisition > .container {
   display: grid;
-  grid-template-columns: 0.95fr 0.8fr 1fr;
-  gap: 60px;
+  grid-template-columns: 0.85fr 0.65fr 1.5fr;
+  gap: 40px;
   align-items: center;
 }
 .book-acquisition h2 {
@@ -205,18 +205,43 @@
   font-style: italic;
   color: var(--rust);
 }
-.acquisition-copy .button {
-  display: flex;
+.book-purchase-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 195px), 1fr));
+  gap: 12px;
   width: 100%;
-  margin-bottom: 14px;
 }
-.acquisition-copy .button:first-of-type {
-  background: #176842;
-  border-color: #176842;
+.book-purchase-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 84px;
+  padding: 12px;
+  border: 1px solid #b7a486;
+  border-radius: 6px;
+  background: #fffcf7;
+  color: #25241f;
+  font-weight: 650;
+  text-align: center;
 }
-.acquisition-copy .button-secondary {
-  color: #176842;
-  border-color: #176842;
+.book-purchase-link:hover {
+  background: #f7f2e8;
+  color: var(--rust);
+}
+.book-purchase-link img {
+  width: 110px;
+  height: 50px;
+  object-fit: contain;
+}
+.acquisition-copy .book-purchase-links {
+  margin-block: 16px;
+}
+@media (max-width: 767px) {
+  .book-purchase-links {
+    grid-template-columns: 1fr;
+  }
 }
 .other-book {
   position: relative;
